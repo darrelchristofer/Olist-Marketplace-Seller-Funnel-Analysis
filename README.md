@@ -5,7 +5,7 @@ An end-to-end data analytics portfolio project analyzing **8,000 marketing leads
 ---
 ## 📌 Business Overview
 
-
+Olist grows by bringing new sellers onto its platform, but the sales team cannot give every lead the same attention. In this project, we want to find where potential sellers drop off and which leads should be contacted first.
 
 ---
 
