@@ -1,6 +1,6 @@
 # Olist-Marketplace-Seller-Funnel-Analysis
 
-An end-to-end data analytics project using Python and SQL to analyze Olist's seller funnel, from marketing lead to closed deal to first order, with recommendations on which leads the sales team should prioritize.
+An end-to-end data analytics portfolio project analyzing **8,000 marketing leads and around 100,000 orders** from Olist, a Brazilian e-commerce company that helps small businesses sell on online marketplaces. This project includes data cleaning in Python, funnel, cohort and seller segmentation analysis in SQL, a logistic regression model to prioritize leads, and a final presentation in Google Slides.
 
 ---
 ## 📌 Business Overview
