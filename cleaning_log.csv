@@ -1,0 +1,33 @@
+table,column,action,rows_affected
+leads,first_contact_date,convert text to date,8000
+leads,origin,fill missing with 'unknown',60
+deals,"has_company, has_gtin, average_stock, declared_product_catalog_size, declared_monthly_revenue",drop columns that are almost empty (number of columns),5
+deals,won_date,convert text to date,842
+deals,lead_behaviour_profile,group two profiles as 'mixed',16
+deals,lead_behaviour_profile,fill missing with 'not_assessed',177
+deals,business_segment,correct 'jewerly' to 'jewelry',8
+deals,business_segment,fill missing with 'unknown',1
+deals,lead_type,fill missing with 'unknown',6
+deals,business_type,fill missing with 'unknown',10
+sellers,seller_city,standardize text,34
+sellers,seller_state,correct the state using the zip code,34
+sellers,seller_city,correct the city using the zip code,53
+orders,order_purchase_timestamp,convert text to date,99441
+orders,order_approved_at,convert text to date,99281
+orders,order_delivered_carrier_date,convert text to date,97658
+orders,order_delivered_customer_date,convert text to date,96476
+orders,order_estimated_delivery_date,convert text to date,99441
+orders,has_date_issue,flag impossible or missing delivery dates,1390
+order_items,shipping_limit_date,convert text to date,112650
+order_items,has_date_issue,flag unrealistic shipping limit,4
+products,"product_name_length, product_description_length",correct column names (number of columns),2
+products,product_category_name,fill missing with 'unknown',610
+products,product_weight_g,change 0 gram to missing,4
+category_translation,product_category_name,add missing categories,3
+category_translation,product_category_name_english,correct spelling,5
+payments,payment_type,rename 'not_defined' to 'unknown',3
+payments,payment_installments,change 0 installments to 1,2
+reviews,review_creation_date,convert text to date,100000
+reviews,review_answer_timestamp,convert text to date,100000
+reviews,review_comment_title,"clean spaces, line breaks and placeholders",2024
+reviews,review_comment_message,"clean spaces, line breaks and placeholders",11776
