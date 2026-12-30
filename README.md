@@ -1,5 +1,10 @@
 # Olist Marketplace Seller Funnel Analysis
-An end-to-end data analytics project analyzing 8,000 marketing leads and 99,441 orders from Olist, a Brazilian e-commerce company that helps small businesses sell on online marketplaces (September 2016 – October 2018)
+
+An end-to-end data analytics portfolio project analyzing 8,000 marketing leads and 99,441 orders from Olist, a Brazilian e-commerce company that helps small businesses sell on online marketplaces (September 2016 – October 2018).
+
+**Tools Used:** SQL (SQLite), Python (pandas, NumPy, SciPy, statsmodels, Matplotlib, seaborn), Google Slides
+
+**Methods / Metrics:** Data Cleaning, Exploratory Data Analysis (EDA), Funnel Analysis, Cohort Analysis, RFMP Segmentation, Chi-Square Test, Cramér's V, Conversion Rate
 
 Slides link:
 
